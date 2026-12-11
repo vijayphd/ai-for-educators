@@ -6,29 +6,31 @@
 ## Prompt
 
 ```text
-Design a {{duration}}-minute session on "{{topic}}" for {{cohort}}.
+Help me design one class session with active learning and an exit check.
 
-Session outcome: {{one measurable outcome}}.
-Students already know: {{prior knowledge}}.
-Room and tools: {{e.g. 60 students, projector, students have laptops / phones only}}.
+Before you start, ask me for the following in one short numbered list. Suggest a default where you can, so I can reply "ok". Skip anything I have already told you or attached.
+- topic and the one outcome students should reach
+- class: programme, year, size
+- what students already know
+- duration, room and tools (projector, laptops, phones only)
+- maximum number of slides
+If something is still unclear and would change the result, ask once more. Otherwise go ahead and state your assumptions.
 
 Include:
-1. A 5-minute opening hook (a question, a short case or a surprising number) relevant to India.
-2. Timed segments (mini-lecture, activity, debrief) adding up exactly to {{duration}} minutes.
-3. One active-learning activity with clear instructions I can read out, group size and what each group produces.
+1. A 5-minute opening hook (a question, short case or surprising number) relevant to India.
+2. Timed segments (mini-lecture, activity, debrief) that add up exactly to the duration.
+3. One active-learning activity with instructions I can read out, group size and what each group produces.
 4. Two likely misconceptions and how to address them.
-5. A 3-question exit ticket that checks the outcome, with answers.
+5. A 3-question exit ticket on the outcome, with answers.
 6. What to do if the activity runs long.
-Keep slides to a maximum of {{n}}; list their titles only.
+List slide titles only.
+
+Before you show me, add up the timings and check the exit-ticket answers.
 ```
 
-## Fill in
+## Have ready
 
-| Placeholder | Example |
-|---|---|
-| `{{topic}}` | Hypothesis testing: choosing the right test |
-| `{{cohort}}` | first-year MBA students |
-| outcome | Choose an appropriate test for a business question given the data type |
+Topic, outcome, class details and duration.
 
 ## Check the output
 

@@ -6,28 +6,25 @@
 ## Prompt
 
 ```text
-Set a question paper for {{course}}, {{exam type}}, maximum marks {{marks}}, duration {{hours}} hours.
-Pattern required by the university:
-{{e.g. Part A: 10 x 2 marks, answer all; Part B: 5 x 13 marks, either/or; Part C: 1 x 15 marks case study}}
-Units and topics:
-{{paste syllabus units}}
-Course outcomes:
-{{paste COs}}
-Required Bloom's distribution: {{e.g. K1-K2 30%, K3-K4 50%, K5-K6 20%}}.
+Help me set a university question paper that covers the syllabus evenly.
 
-First produce a BLUEPRINT table: Question no. | Unit | CO | Bloom's level | Marks.
-Check and state: marks per unit, marks per CO, and the Bloom's percentages achieved.
-Only then write the questions. In either/or pairs, both options must be at the same level and difficulty.
-Finish with a short answer scheme for each question (key points and mark split).
+Before you start, ask me for the following in one short numbered list. Suggest a default where you can, so I can reply "ok". Skip anything I have already told you or attached.
+- course, exam type, maximum marks and duration
+- the question pattern my university requires
+- syllabus units
+- course outcomes
+- required Bloom's distribution
+If something is still unclear and would change the result, ask once more. Otherwise go ahead and state your assumptions.
+
+First show a blueprint table: Question no. | Unit | CO | Bloom's level | Marks, with marks per unit, marks per CO and the Bloom's percentages achieved. Wait for my approval.
+Then write the questions. In either/or pairs both options must be at the same level and difficulty. Finish with a short answer scheme (key points and mark split).
+
+Before you show me, recount the totals and solve every numerical question.
 ```
 
-## Fill in
+## Have ready
 
-| Placeholder | Example |
-|---|---|
-| `{{course}}` | Decision Science |
-| exam type | end-semester examination, MBA semester 2 |
-| pattern | from your university's regulations |
+The syllabus, course outcomes and your university's paper pattern.
 
 ## Check the output
 

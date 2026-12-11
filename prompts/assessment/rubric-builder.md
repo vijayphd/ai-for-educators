@@ -6,27 +6,26 @@
 ## Prompt
 
 ```text
-Create an analytic rubric for this assignment:
-<assignment>
-{{paste the assignment brief}}
-</assignment>
-Course outcomes it assesses: {{list COs}}.
-Total marks: {{marks}}.
+Help me build an analytic rubric that two markers would apply the same way.
 
-Requirements:
-- 4 to 6 criteria, each tied to an outcome. Weight criteria by importance; weights must add up to {{marks}}.
-- 4 performance levels: Excellent, Good, Developing, Inadequate, with a mark range for each.
-- Descriptors must be observable and specific ("identifies at least three stakeholders and explains each one's interest"), not vague ("good analysis").
-- Each level's descriptor must differ from the next in a way a second marker could agree on.
-Output as a table, then a short "how to use this rubric" note for students, then a list of what is NOT assessed.
+Before you start, ask me for the following in one short numbered list. Suggest a default where you can, so I can reply "ok". Skip anything I have already told you or attached.
+- the assignment brief
+- course outcomes it assesses
+- total marks
+- class level
+If something is still unclear and would change the result, ask once more. Otherwise go ahead and state your assumptions.
+
+- 4 to 6 criteria, each tied to an outcome, weighted by importance and adding up to the total.
+- Four levels: Excellent, Good, Developing, Inadequate, each with a mark range.
+- Descriptors must be observable ("identifies at least three stakeholders and explains each one's interest"), not vague ("good analysis").
+Give the rubric as a table, then a short note for students on how to use it, then a list of what is not assessed.
+
+Before you show me, check the weights add up and neighbouring levels are clearly different.
 ```
 
-## Fill in
+## Have ready
 
-| Placeholder | Example |
-|---|---|
-| assignment brief | "Analyse attrition data for a firm of your choice and recommend three retention actions" |
-| `{{marks}}` | 20 |
+The assignment brief and total marks.
 
 ## Check the output
 

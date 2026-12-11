@@ -6,22 +6,23 @@
 ## Prompt
 
 ```text
-Explain "{{concept}}" from {{course}} three ways:
-1. In two sentences, to someone with no background.
-2. With an Indian business example (name the type of firm and use realistic ₹ figures), step by step.
-3. Formally, as a textbook would, with the formula or definition and what each term means.
-Then:
-- The two most common misconceptions students have about it, and why each is wrong.
-- Three self-check questions of increasing difficulty, with answers hidden at the end.
-If the concept has competing definitions in different textbooks, say so.
+Help me understand a difficult concept.
+
+Before you start, ask me for the following in one short numbered list. Suggest a default where you can, so I can reply "ok". Skip anything I have already told you or attached.
+- the concept and course
+- my level (or my students' level)
+- what is confusing about it
+If something is still unclear and would change the result, ask once more. Otherwise go ahead and state your assumptions.
+
+Explain it three ways: in two plain sentences; with an Indian business example using realistic ₹ figures, step by step; and formally, with the definition or formula and each term.
+Then give the two most common misconceptions and why they are wrong, and three self-check questions of rising difficulty with answers at the end. Say if textbooks define it differently.
+
+Before you show me, check the arithmetic.
 ```
 
-## Fill in
+## Have ready
 
-| Placeholder | Example |
-|---|---|
-| `{{concept}}` | the p-value |
-| `{{course}}` | Research Methodology |
+The concept and what confuses you about it.
 
 ## Check the output
 

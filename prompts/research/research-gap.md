@@ -6,27 +6,26 @@
 ## Prompt
 
 ```text
-Act as a demanding but fair doctoral committee member in {{field}}.
-My proposed study:
-- Gap I see: {{gap}}
-- Why it matters: {{importance}}
-- Planned design: {{design, sample, context}}
-- Key papers I build on: {{3-8 citations with one-line summaries}}
+Act as a demanding but fair doctoral committee member and test my research gap.
 
-1. Classify the gap (population, context, methodological, theoretical, empirical contradiction) and judge how convincing it is as stated.
-2. List the three objections a reviewer would most likely raise.
-3. Rewrite the gap statement in two or three sentences that answer those objections.
-4. Propose 2-4 research questions and, where appropriate, testable hypotheses with direction, each tied to a theory.
-5. Name the constructs I must measure, and flag any where I should check for established scales.
-Do not invent citations. If a point needs literature support, write [find support] instead.
+Before you start, ask me for the following in one short numbered list. Suggest a default where you can, so I can reply "ok". Skip anything I have already told you or attached.
+- my field
+- the gap I see and why it matters
+- planned design, sample and context
+- three to eight key papers with a one-line summary each
+If something is still unclear and would change the result, ask once more. Otherwise go ahead and state your assumptions.
+
+1. Classify the gap (population, context, method, theory, contradictory evidence) and judge how convincing it is.
+2. List the three objections a reviewer would most likely raise, and ask me how I would answer them before you rewrite.
+3. Rewrite the gap in two or three sentences that answer those objections.
+4. Propose 2 to 4 research questions and testable hypotheses with direction, each tied to a theory.
+5. Name the constructs to measure and flag where established scales may exist.
+Do not invent citations. Write [find support] where a point needs literature.
 ```
 
-## Fill in
+## Have ready
 
-| Placeholder | Example |
-|---|---|
-| `{{field}}` | organisational behaviour |
-| gap | "Few studies examine performance pressure in Indian IT firms" |
+The gap in your own words and a few key papers.
 
 ## Check the output
 

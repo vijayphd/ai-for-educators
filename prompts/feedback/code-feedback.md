@@ -6,28 +6,28 @@
 ## Prompt
 
 ```text
-Review this {{language}} code submitted for the assignment below. The student is a {{cohort}} learner.
-<assignment>
-{{assignment brief}}
-</assignment>
-<code>
-{{paste code}}
-</code>
+Help me give feedback on a student's R or Python analytics code.
+
+Before you start, ask me for the following in one short numbered list. Suggest a default where you can, so I can reply "ok". Skip anything I have already told you or attached.
+- the assignment brief
+- the code
+- the student's level
+- the data or its column names, if available
+If something is still unclear and would change the result, ask once more. Otherwise go ahead and state your assumptions.
 
 Report in four parts:
-1. Does it answer the question? Point out any step that would produce a wrong or misleading result (for example, wrong test for the data type, leakage between train and test, misread coefficient).
-2. Statistical or analytical judgement: choices that are defensible but could be better, with the reason.
-3. Code clarity: naming, repetition, comments. Maximum three points.
+1. Does it answer the question? Point out any step that gives a wrong or misleading result (wrong test, leakage between train and test, misread coefficient).
+2. Analytical judgement: defensible choices that could be better, with reasons.
+3. Code clarity: at most three points.
 4. One thing the student did well.
-Quote line numbers or code snippets. Do not rewrite the whole solution; show at most one short corrected snippet per issue.
+Quote line numbers or snippets. Do not rewrite the solution; at most one short corrected snippet per issue.
+
+Run the code if you can. If you cannot, say which claimed errors I should confirm.
 ```
 
-## Fill in
+## Have ready
 
-| Placeholder | Example |
-|---|---|
-| `{{language}}` | Python (pandas, statsmodels) |
-| assignment | "Test whether overtime is associated with attrition and report the effect size" |
+The assignment brief and the student's code, without their name.
 
 ## Check the output
 

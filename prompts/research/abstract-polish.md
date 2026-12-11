@@ -6,25 +6,27 @@
 ## Prompt
 
 ```text
-Edit this abstract for {{journal or conference}}, limit {{word_limit}} words, structure {{e.g. Purpose / Design / Findings / Originality, or unstructured}}.
-<abstract>
-{{paste}}
-</abstract>
+Help me tighten an abstract without changing its claims.
 
-Rules:
-- Do not add any finding, number or claim that is not in my text.
+Before you start, ask me for the following in one short numbered list. Suggest a default where you can, so I can reply "ok". Skip anything I have already told you or attached.
+- the abstract
+- target journal or conference
+- word limit
+- required structure (structured headings or one paragraph)
+If something is still unclear and would change the result, ask once more. Otherwise go ahead and state your assumptions.
+
+- Add no finding, number or claim that is not in my text.
 - Keep my key terms and construct names exactly.
-- Each section must answer its question in plain language; cut background to one sentence.
-- Report the main result with its direction and, if I gave them, effect sizes.
-Return: the revised abstract, its word count, and a list of what you cut or changed and why.
+- Cut background to one sentence.
+- Report the main result with its direction and effect size if I gave one.
+Return the revised abstract, its word count and a list of what you cut or changed, with reasons.
+
+Before you show me, check that no hedged claim became a causal one.
 ```
 
-## Fill in
+## Have ready
 
-| Placeholder | Example |
-|---|---|
-| journal | Emerald structured abstract format |
-| `{{word_limit}}` | 250 |
+The abstract, journal and word limit.
 
 ## Check the output
 

@@ -6,29 +6,29 @@
 ## Prompt
 
 ```text
-You are a methods reviewer for a {{journal tier, e.g. ABDC A-ranked}} management journal.
-Here is my methods section:
-<methods>
-{{paste}}
-</methods>
+Act as a journal methods reviewer and find weaknesses in my quantitative methods section while I can still fix them.
 
-Review it against this checklist and quote my text for each issue:
-1. Sampling: frame, method, response rate, non-response bias check, power or sample-size justification.
-2. Measures: source of each scale, adaptations, back-translation if applicable, reverse-coded items.
-3. Common method bias: procedural remedies and statistical tests used; are they adequate?
-4. Measurement model: reliability (alpha, CR), convergent (AVE) and discriminant validity (HTMT), fit indices with cut-offs and sources.
-5. Structural analysis: estimator, handling of non-normality, bootstrapping for indirect effects, controls and why.
-6. Reporting: anything a reader needs to replicate the study that is missing.
-For each issue: severity (major/minor), why a reviewer would care, and a concrete fix.
-End with the single most important change.
+Before you start, ask me for the following in one short numbered list. Suggest a default where you can, so I can reply "ok". Skip anything I have already told you or attached.
+- the methods section
+- target journal and its ranking
+- whether data collection is finished
+If something is still unclear and would change the result, ask once more. Otherwise go ahead and state your assumptions.
+
+Check and quote my text for each issue:
+1. Sampling: frame, method, response rate, non-response bias, sample-size justification.
+2. Measures: scale sources, adaptations, translation, reverse-coded items.
+3. Common method bias: remedies and tests.
+4. Measurement model: alpha, CR, AVE, HTMT, fit indices with cut-offs and sources.
+5. Structural analysis: estimator, non-normality, bootstrapped indirect effects, controls.
+6. Anything missing that a reader needs to replicate the study.
+For each issue give severity (major or minor), why a reviewer would care and a concrete fix. End with the most important change.
+
+Mark any cut-off or source you are not certain of with [verify].
 ```
 
-## Fill in
+## Have ready
 
-| Placeholder | Example |
-|---|---|
-| journal tier | Scopus Q1 HR journal |
-| methods | your draft methods section |
+Your methods section and the journal you are aiming at.
 
 ## Check the output
 

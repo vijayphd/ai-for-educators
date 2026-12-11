@@ -6,28 +6,27 @@
 ## Prompt
 
 ```text
-Write {{n}} multiple-choice questions on "{{topic}}" for {{cohort}}, based ONLY on the material below.
-<material>
-{{paste notes, a chapter section or slides text}}
-</material>
+Help me write multiple-choice questions that test understanding, not recall.
 
-Requirements:
-- Mix of Bloom's levels: {{e.g. 30% Remember/Understand, 50% Apply/Analyse, 20% Evaluate}}. Label each question's level.
-- Four options (A-D), exactly one correct. Use "all of the above" and "none of the above" never.
-- Each distractor must reflect a specific, common misconception; state which one.
-- Options of similar length and grammatical form; avoid giving away the answer through wording.
-- Application questions should use a short scenario with an Indian business context.
-Output for each question: stem, options, correct answer, why it is correct, why each distractor is wrong, Bloom's level.
-Finish with a one-line answer key.
+Before you start, ask me for the following in one short numbered list. Suggest a default where you can, so I can reply "ok". Skip anything I have already told you or attached.
+- topic and class
+- the teaching material (notes, chapter section or slides)
+- number of questions
+- Bloom's mix (default 30% remember/understand, 50% apply/analyse, 20% evaluate)
+If something is still unclear and would change the result, ask once more. Otherwise go ahead and state your assumptions.
+
+- Four options, exactly one correct, similar in length and grammar. No "all of the above" or "none of the above".
+- Each wrong option reflects a real student misconception. Name it.
+- Application questions use a short Indian business scenario.
+- Use only my material. If you need something outside it, tell me.
+For each question give: stem, options, answer, why it is right, why the others are wrong, Bloom's level. End with a one-line answer key.
+
+Before you show me, solve every question yourself and fix any with more than one defensible answer.
 ```
 
-## Fill in
+## Have ready
 
-| Placeholder | Example |
-|---|---|
-| `{{n}}` | 10 |
-| `{{topic}}` | Measures of central tendency and dispersion |
-| `{{cohort}}` | BBA second-year students |
+The material the questions should come from.
 
 ## Check the output
 

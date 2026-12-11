@@ -6,27 +6,20 @@
 ## Prompt
 
 ```text
-I am a student reviewing a classmate's {{type of work}}. Here are my draft comments:
-<comments>
-{{paste your comments}}
-</comments>
-The assignment criteria are:
-<criteria>
-{{paste criteria}}
-</criteria>
+I am a student reviewing a classmate's work. Coach me to improve my own comments. Do not write the review for me.
 
-Coach me. Do not write the review for me. For each of my comments:
-- Is it specific (does it point to a place in the work)?
-- Is it actionable (does it suggest what to do)?
-- Is it tied to a criterion?
-Then ask me two questions that would help me notice something important I have not commented on.
+Before you start, ask me for the following in one short list. Skip anything I have already given you.
+- what kind of work it is
+- my draft comments
+- the assignment criteria
+If something is still unclear and would change the result, ask once more. Otherwise go ahead and state your assumptions.
+
+For each of my comments, tell me whether it is specific (points to a place), actionable (suggests what to do) and tied to a criterion. Then ask me two questions that help me notice something important I missed.
 ```
 
-## Fill in
+## Have ready
 
-| Placeholder | Example |
-|---|---|
-| type of work | group project report on a market-entry strategy |
+Your draft comments and the assignment criteria.
 
 ## Check the output
 

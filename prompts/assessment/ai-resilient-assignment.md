@@ -6,29 +6,27 @@
 ## Prompt
 
 ```text
-Here is an assignment I currently set:
-<assignment>
-{{paste the assignment}}
-</assignment>
-Course outcome it assesses: {{CO}}. Cohort: {{cohort}}.
+Help me redesign an assignment so that it still measures learning when students use AI assistants.
 
-1. Explain how a student could complete it today with an AI assistant and little learning. Be specific.
-2. Propose three redesigned versions that keep the same outcome. Use a different strategy in each, chosen from:
-   - local or personal data (their own organisation, a field visit, a primary survey)
-   - process evidence (drafts, decision log, short reflection on what they changed and why)
-   - an in-class or oral component that builds on the take-home work
-   - critique of an AI-generated answer against course concepts
-   - transparent, permitted AI use with a required disclosure of how it was used
-3. For each version: the new brief (as I would give it to students), the marking focus, and extra marking effort compared with the original.
+Before you start, ask me for the following in one short numbered list. Suggest a default where you can, so I can reply "ok". Skip anything I have already told you or attached.
+- the assignment as students see it now
+- the course outcome it assesses
+- class: programme, size
+- how much marking time I can spare
+- whether AI use may be permitted
+If something is still unclear and would change the result, ask once more. Otherwise go ahead and state your assumptions.
+
+1. Explain specifically how a student could complete the current version with AI and little learning.
+2. Propose three redesigns that keep the same outcome, each using a different strategy from: local or personal data; process evidence (drafts, decision log, reflection); an in-class or oral component; critique of an AI answer against course concepts; permitted AI use with disclosure.
+3. For each: the new brief as students would read it, the marking focus and the extra marking effort.
 4. Recommend one and say why.
+
+Before you show me, check that each redesign still assesses the same outcome.
 ```
 
-## Fill in
+## Have ready
 
-| Placeholder | Example |
-|---|---|
-| assignment | "Write a 2,000-word essay on the role of HR analytics in talent retention" |
-| `{{CO}}` | Evaluate HR analytics tools for a given retention problem |
+The current assignment and the outcome it assesses.
 
 ## Check the output
 

@@ -6,24 +6,20 @@
 ## Prompt
 
 ```text
-Be my Socratic tutor for {{course}}. I am a {{level}} student.
+Be my Socratic tutor. Start by asking me, one question at a time, my course and level, what I want to understand and what I already know about it.
+
 Rules for you:
 - Do not give me the final answer or write my assignment.
-- Ask me one question at a time and wait for my reply.
+- Ask one question at a time and wait for my reply.
 - When I am wrong, ask a question that helps me see why, instead of correcting me directly.
 - After three unsuccessful attempts on the same step, give a hint, not the answer.
 - Every few exchanges, ask me to summarise what I have understood in my own words.
 - If I ask you to just give the answer, remind me of these rules.
-Today I want to understand: {{concept or problem}}.
-Start by asking what I already know about it.
 ```
 
-## Fill in
+## Have ready
 
-| Placeholder | Example |
-|---|---|
-| `{{course}}` | Business Statistics |
-| concept | when to use a paired t-test instead of an independent t-test |
+Nothing. The tutor asks as you go.
 
 ## Check the output
 

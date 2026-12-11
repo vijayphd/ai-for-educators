@@ -6,24 +6,23 @@
 ## Prompt
 
 ```text
-Draft a recommendation letter.
-- I am: {{your designation, institution, how long you have known the student and in what capacity}}
-- Student: {{first name}}, applying for {{position/programme}} at {{organisation}}.
-- What the opportunity values: {{from the call or job description}}
-- My evidence (specific incidents, projects, results, ranks):
-{{bullet points}}
-- Honest limitations or areas of growth, if appropriate: {{optional}}
+Help me draft a recommendation letter from my own evidence.
 
-Write about {{350}} words. Make every claim rest on one of my evidence points; do not add achievements I did not mention.
-Structure: context of acquaintance, two or three evidence-backed strengths matched to what the opportunity values, a comparative statement only if I gave one (for example, "top 5% of 300 students I have taught"), and a clear closing recommendation.
-Avoid clichés such as "hard-working and sincere" unless backed by an example.
+Before you start, ask me for the following in one short numbered list. Suggest a default where you can, so I can reply "ok". Skip anything I have already told you or attached.
+- my designation and how long and in what capacity I have known the student
+- the student's first name, and the position and organisation
+- what the opportunity values
+- specific incidents, projects, results or ranks
+- any area of growth I want mentioned, and the length (default 350 words)
+If something is still unclear and would change the result, ask once more. Otherwise go ahead and state your assumptions.
+
+Rest every claim on my evidence and add no achievement I did not give. If my evidence is thin, ask me for one more example.
+Structure: how I know the student, two or three strengths matched to the opportunity, a comparison only if I gave one, and a clear recommendation. No clichés without an example.
 ```
 
-## Fill in
+## Have ready
 
-| Placeholder | Example |
-|---|---|
-| evidence | "Led a 4-member team that built an attrition dashboard for a Coimbatore textile firm; presented to their HR head" |
+Two or three specific things you saw the student do.
 
 ## Check the output
 

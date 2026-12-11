@@ -2,7 +2,7 @@
 
 # AI for Educators
 
-**A tested prompt library, ready-to-install agent skills and practical guides for teachers and researchers who want to use AI well: to save time on routine work and spend it on teaching.**
+**A prompt library, ready-to-install agent skills and practical guides for teachers and researchers who want to use AI well: to save time on routine work and spend it on teaching.**
 
 Course design · Assessment · Feedback · Research writing · OBE documentation · Responsible use
 
@@ -19,15 +19,15 @@ Written by a management professor for colleagues in higher education, with the I
 
 | | What it is | Start here |
 |---|---|---|
-| **Prompt library** | 23 copy-paste prompts with placeholders, examples and a "check the output" list | [Prompt library](#prompt-library) |
+| **Prompt library** | 23 copy-paste prompts that ask you for what they need, each with a "check the output" list | [Prompt library](#prompt-library) |
 | **Agent skills** | 6 reusable skills in the open [Agent Skills](https://agentskills.io) format, for Claude and other agents that support it | [Agent skills](#agent-skills) |
 | **Guides** | Responsible use, course AI policies, disclosure in publications, assessment design | [Guides](#guides) |
 
 ## How to use a prompt
 
 1. Open a prompt and copy the text inside the box.
-2. Replace every `{{placeholder}}` with your details. The **Fill in** table shows an example for each.
-3. Paste it into your assistant. If the first answer is close but not right, reply with what to change; you rarely need to start again.
+2. Paste it into your assistant as it is. There is nothing to fill in.
+3. Answer its questions, and attach files (syllabus, notes, draft) where it asks. Reply "ok" to accept its suggestions, then say what to change if the result is not right.
 4. Go through **Check the output** before you use anything. Assistants are fluent, not infallible.
 
 **Never paste personal data** (student names, roll numbers, marks, contact details, identifiable survey responses) into a general-purpose AI tool. Anonymise first. See [responsible use](guides/responsible-use.md).
@@ -126,7 +126,7 @@ Then just ask, for example, "build a rubric for this assignment", and the skill 
 ## Principles behind this library
 
 - **The teacher stays in charge.** Prompts produce drafts and second opinions, never final grades or unverified facts.
-- **Grounded in your material.** Prompts ask the assistant to work from what you paste, and to flag what it is unsure of.
+- **Grounded in your material.** Prompts ask the assistant to work from what you give it, and to flag what it is unsure of.
 - **Built-in checks.** Every prompt ends with what to verify, because that is where AI use goes wrong.
 - **Tool-neutral.** No prompt depends on one vendor.
 
@@ -138,7 +138,7 @@ Then just ask, for example, "build a rubric for this assignment", and the skill 
 
 ## Contributing
 
-Have a prompt that saves you time every week? Please [open an issue](https://github.com/vijayphd/ai-for-educators/issues) or a pull request. New prompts should follow the existing format (title, **Use it for**, a `text` prompt block, **Fill in**, **Check the output**); `python scripts/check.py` validates the structure.
+Have a prompt that saves you time every week? Please [open an issue](https://github.com/vijayphd/ai-for-educators/issues) or a pull request. New prompts should follow the existing format (title, **Use it for**, a `text` prompt block that asks for its inputs instead of using placeholders, **Have ready**, **Check the output**); `python scripts/check.py` validates the structure.
 
 ## License
 

@@ -6,30 +6,26 @@
 ## Prompt
 
 ```text
-Act as an outcome-based education (OBE) reviewer.
+Help me write or repair course outcomes for outcome-based education (OBE), so that each one can be measured.
 
-Course: {{course_title}} for {{programme}}.
-Current course outcomes:
-{{paste existing COs, or "none yet"}}
-Syllabus units:
-{{paste unit titles}}
+Before you start, ask me for the following in one short numbered list. Suggest a default where you can, so I can reply "ok". Skip anything I have already told you or attached.
+- course title and programme
+- existing course outcomes, if any
+- syllabus unit titles
+- the Bloom's labels my university uses (K1-K6 or L1-L6)
+If something is still unclear and would change the result, ask once more. Otherwise go ahead and state your assumptions.
 
-Task:
-1. Rewrite or write 5 to 6 course outcomes. Each must start with "Students will be able to", use ONE measurable action verb, name the content, and where useful a condition or standard.
-2. Tag each with its Bloom's level (K1 Remember to K6 Create) and the units it covers.
-3. Make sure at least two outcomes are at K4 or above.
-4. Show a table: CO | Statement | Bloom's level | Units | How it could be assessed.
-5. Below the table, explain each change you made to the original outcomes in one line.
-Avoid vague verbs: understand, know, learn, appreciate, be aware of.
+Write 5 to 6 outcomes. Each starts with "Students will be able to", uses one measurable verb, names the content and, where useful, a condition or standard. At least two must be at level 4 or above. Do not use understand, know, learn, appreciate or be aware of.
+
+Show a table: CO | Statement | Bloom's level | Units | How it could be assessed.
+Then explain each change from my originals in one line.
+
+Before you show me, check for one verb per outcome and that every outcome can be assessed.
 ```
 
-## Fill in
+## Have ready
 
-| Placeholder | Example |
-|---|---|
-| `{{course_title}}` | Performance Management |
-| `{{programme}}` | MBA (HR specialisation), semester 3 |
-| existing COs | "CO1: Understand the concept of performance management..." |
+Your current outcomes (if any) and the unit titles.
 
 ## Check the output
 

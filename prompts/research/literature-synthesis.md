@@ -6,25 +6,26 @@
 ## Prompt
 
 ```text
-Below are abstracts and my notes for {{n}} papers on {{topic}}. Each starts with an ID in square brackets.
-<papers>
-[P1] Author (Year). Title. Abstract... My notes...
-[P2] ...
-</papers>
+Help me synthesise papers I have read. This is not a literature search.
 
-Using ONLY these papers:
-1. A synthesis matrix: Paper ID | Context (country, sector, sample) | Method | Key constructs | Main finding.
-2. Three to five themes. For each, which papers support it, and where they disagree and why that might be (sample, measures, context).
-3. Gaps: what is under-studied (for example, Indian context, SMEs, longitudinal designs, a missing moderator). Tie each gap to the papers that reveal it.
-Cite paper IDs for every claim. If something is not in the papers, say "not covered" instead of filling in from general knowledge.
+Before you start, ask me for the following in one short numbered list. Suggest a default where you can, so I can reply "ok". Skip anything I have already told you or attached.
+- the topic
+- abstracts and my notes for each paper (I can attach them)
+- the question or section the synthesis is for
+If something is still unclear and would change the result, ask once more. Otherwise go ahead and state your assumptions.
+
+Give each paper an ID such as [P1], then using only these papers:
+1. A matrix: Paper ID | Context | Method | Key constructs | Main finding.
+2. Three to five themes, which papers support each, where they disagree and why.
+3. Gaps (context, sector, design, missing moderator), each tied to the papers that reveal it.
+Cite paper IDs for every claim. If something is not in the papers, say "not covered".
+
+Before you show me, check each claim against the paper it cites.
 ```
 
-## Fill in
+## Have ready
 
-| Placeholder | Example |
-|---|---|
-| `{{topic}}` | performance pressure and unethical pro-organisational behaviour |
-| papers | 10-25 abstracts with your reading notes |
+Your abstracts and reading notes.
 
 ## Check the output
 

@@ -6,29 +6,29 @@
 ## Prompt
 
 ```text
-Write an original teaching case of about {{word_count}} words for {{course}} on the concept of {{concept}}.
+Help me write an original teaching case with a decision point, set in India.
 
-Setting: a fictional {{industry}} company in {{city/state}}, India. Do NOT use real company names or real people.
-Protagonist: a manager facing a decision with a deadline.
-Structure:
-1. Opening paragraph: the decision, who must make it, and by when.
-2. Company and industry background (fictional but plausible, with realistic Indian figures in ₹ lakh or crore).
-3. The problem in detail, with at least two reasonable options and the trade-offs between them.
-4. Two exhibits as tables (for example, sales by region, survey results, cost comparison) with numbers that are internally consistent.
-5. End without revealing what the protagonist chose.
-Then, separately:
-- 5 discussion questions moving from understanding to recommendation.
-- A teaching note: learning objectives, a suggested 75-minute board plan, and an analysis of each option using the exhibits.
+Before you start, ask me for the following in one short numbered list. Suggest a default where you can, so I can reply "ok". Skip anything I have already told you or attached.
+- course and the concept the case should teach
+- industry and city or state
+- level of students
+- length in words (default 1,500)
+If something is still unclear and would change the result, ask once more. Otherwise go ahead and state your assumptions.
+
+Use a fictional company and fictional people, never real ones.
+1. Open with the decision, who must make it and by when.
+2. Give company and industry background with realistic figures in ₹ lakh or crore.
+3. Set out the problem with at least two reasonable options and their trade-offs.
+4. Add two exhibits as tables with internally consistent numbers.
+5. End without revealing the choice.
+Then, separately: 5 discussion questions moving from understanding to recommendation, and a teaching note with learning objectives, a 75-minute board plan and an analysis of each option using the exhibits.
+
+Before you show me, recompute every total and percentage in the exhibits.
 ```
 
-## Fill in
+## Have ready
 
-| Placeholder | Example |
-|---|---|
-| `{{course}}` | Compensation Management |
-| `{{concept}}` | internal equity versus market competitiveness |
-| `{{industry}}`, `{{city/state}}` | mid-sized IT services firm, Coimbatore |
-| `{{word_count}}` | 1,500 |
+The concept you want taught, and an industry and place.
 
 ## Check the output
 

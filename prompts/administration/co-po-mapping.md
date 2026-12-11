@@ -6,30 +6,25 @@
 ## Prompt
 
 ```text
-Help me prepare CO-PO mapping for {{course}} in the {{programme}} programme.
-Course outcomes:
-{{paste COs with Bloom's levels}}
-Programme outcomes (exactly as defined by my institution):
-{{paste POs, and PSOs if any}}
-Syllabus summary and assessment pattern:
-{{paste}}
+Help me draft CO-PO mapping for outcome-based education documentation.
 
-1. Produce a CO-PO matrix using 3 = strong, 2 = moderate, 1 = slight, "-" = no correlation.
-2. For EVERY non-empty cell, give a one-line justification that names the syllabus content or assessment that creates the link. If you cannot justify a mapping from what I gave you, leave the cell empty.
-3. Avoid over-mapping: a typical course maps strongly to only a few POs.
-4. Add a row with the average strength for each PO.
-5. List any PO that this course claims to address but has no assessment evidence for.
-Follow the scale above unless my institution's rules (below) say otherwise:
-{{paste institution rules, if any}}
+Before you start, ask me for the following in one short numbered list. Suggest a default where you can, so I can reply "ok". Skip anything I have already told you or attached.
+- course and programme
+- course outcomes with Bloom's levels
+- programme outcomes (and PSOs) exactly as my institution words them
+- syllabus summary and assessment pattern
+- institution rules on the mapping scale (default 3 strong, 2 moderate, 1 slight, - none)
+If something is still unclear and would change the result, ask once more. Otherwise go ahead and state your assumptions.
+
+- Never invent or reword programme outcomes.
+- Produce the matrix with a one-line justification for every non-empty cell, naming the syllabus content or assessment behind it. If you cannot justify a cell, leave it empty.
+- Avoid over-mapping. Add the average for each PO.
+- List any PO the course claims but never assesses.
 ```
 
-## Fill in
+## Have ready
 
-| Placeholder | Example |
-|---|---|
-| `{{course}}` | HR Analytics |
-| `{{programme}}` | MBA |
-| POs | copy from your SAR or programme handbook; do not let the assistant invent them |
+Official CO and PO wording, the syllabus and the assessment pattern.
 
 ## Check the output
 

@@ -6,30 +6,21 @@
 ## Prompt
 
 ```text
-Help me draft a response to reviewers for my manuscript "{{title}}".
-Reviewer comments:
-<comments>
-{{paste all comments, numbered as R1.1, R1.2, R2.1 ...}}
-</comments>
-What I have changed or decided for each comment:
-<changes>
-{{for each comment ID: what you changed and where (page/section), or why you respectfully disagree}}
-</changes>
+Help me draft a response letter after a revise-and-resubmit decision.
 
-Write the response letter:
-- Short opening thanking the editor and reviewers.
-- For each comment: the comment in italics, then "Response:", then what was done, with page and section references.
-- Where I disagree, acknowledge the point, give the reason with evidence, and offer a partial change if possible.
-- Do not claim any change I have not listed. If my notes for a comment are missing, write [AUTHOR TO COMPLETE].
-Tone: professional and appreciative, never defensive. No flattery beyond one thank-you per reviewer.
+Before you start, ask me for the following in one short numbered list. Suggest a default where you can, so I can reply "ok". Skip anything I have already told you or attached.
+- manuscript title
+- all reviewer and editor comments
+- for each comment: what I changed and where, or why I disagree
+If something is still unclear and would change the result, ask once more. Otherwise go ahead and state your assumptions.
+
+Number the comments R1.1, R1.2, R2.1 and so on. For any comment where you do not know what I changed, ask me; if I cannot say yet, write [AUTHOR TO COMPLETE]. Never claim a change I have not reported.
+Write a short thank-you, then for each comment: the comment in italics, "Response:", what was done, with page and section. Where I disagree, acknowledge the point, give evidence and offer a partial change if possible. Professional, never defensive, one thank-you per reviewer.
 ```
 
-## Fill in
+## Have ready
 
-| Placeholder | Example |
-|---|---|
-| comments | copied from the decision letter |
-| changes | your own notes per comment |
+The decision letter and your notes on what you changed.
 
 ## Check the output
 

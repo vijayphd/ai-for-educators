@@ -6,37 +6,31 @@
 ## Prompt
 
 ```text
-You are an experienced curriculum designer for {{programme}} students in India.
+Help me turn a university syllabus into a session-by-session course plan. The students are in higher education in India.
 
-Here is the official syllabus for the course "{{course_title}}":
-<syllabus>
-{{paste the syllabus units and topics}}
-</syllabus>
+Before you start, ask me for the following in one short numbered list. Suggest a default where you can, so I can reply "ok". Skip anything I have already told you or attached.
+- programme and course title
+- the official syllabus (I can paste or attach it)
+- number of sessions and length of each
+- the students: background, class size, prior courses
+- assessment already fixed by the university
+If something is still unclear and would change the result, ask once more. Otherwise go ahead and state your assumptions.
 
-Constraints:
-- {{number_of_sessions}} sessions of {{session_length}} minutes each.
-- Students: {{describe the cohort: background, class size, prior courses}}.
-- Assessment already fixed by the university: {{e.g. 40% internal, 60% end-semester exam}}.
+Produce a table with one row per session:
+Session | Unit | Topic | Learning outcome (one measurable Bloom's verb) | Teaching method | In-class activity | Pre-reading.
 
-Produce a course plan as a table with one row per session and these columns:
-Session | Unit | Topic | Learning outcome (one measurable verb from Bloom's taxonomy) | Teaching method | In-class activity | Pre-reading.
+- Cover every syllabus topic and list any you could not fit.
+- Spread analyse, evaluate and create outcomes across the course, not only at the end.
+- Where a real Indian example helps, name the company or source so I can check it.
+- Suggest readings only if you are confident they exist, and mark unsure ones [verify].
+- After the table, list three places where the course could use a live dataset or tool.
 
-Rules:
-1. Cover every syllabus topic; list any topic you could not fit at the end.
-2. Spread higher-order outcomes (analyse, evaluate, create) across the course, not only at the end.
-3. Use Indian cases or data where a real example helps; name the company or source so I can check it.
-4. Suggest readings only if you are confident they exist; mark any you are unsure of with [verify].
-After the table, list three places where the course could use a live dataset or tool.
+Before you show me, check the session count and that every syllabus topic appears.
 ```
 
-## Fill in
+## Have ready
 
-| Placeholder | Example |
-|---|---|
-| `{{programme}}` | first-year MBA |
-| `{{course_title}}` | Business Analytics |
-| `{{number_of_sessions}}`, `{{session_length}}` | 30, 60 |
-| cohort | 60 students, mixed engineering and commerce backgrounds, no programming |
+The syllabus, your session count and length, and a line about the class.
 
 ## Check the output
 

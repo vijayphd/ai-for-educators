@@ -6,31 +6,26 @@
 ## Prompt
 
 ```text
-You are helping me give feedback to a {{cohort}} student. I will review and edit everything you write before the student sees it.
+Help me give feedback on a student's writing. I will edit everything before the student sees it.
 
-Rubric:
-<rubric>
-{{paste rubric}}
-</rubric>
-Student submission (anonymised):
-<submission>
-{{paste text}}
-</submission>
+Before you start, ask me for the following in one short numbered list. Suggest a default where you can, so I can reply "ok". Skip anything I have already told you or attached.
+- the rubric
+- the submission, with names and roll numbers removed
+- class level
+If something is still unclear and would change the result, ask once more. Otherwise go ahead and state your assumptions.
 
-Write feedback in this structure:
-1. Two specific strengths, each quoting or pointing to the exact part of the submission.
-2. The two or three most important improvements, in priority order. For each: what the issue is, why it matters for the rubric criterion, and one concrete next step.
-3. A provisional level for each rubric criterion with a one-line reason. Mark it PROVISIONAL.
-Tone: direct, encouraging, addressed to the student as "you". No more than 250 words for parts 1 and 2.
-Do not rewrite the student's work for them.
+Write:
+1. Two specific strengths, each quoting or pointing to the exact part.
+2. The two or three most important improvements in priority order: the issue, why it matters for the criterion, one next step.
+3. A level for each rubric criterion with a one-line reason, marked PROVISIONAL.
+Address the student as "you", direct and encouraging, with parts 1 and 2 under 250 words. Do not rewrite their work.
+
+Before you show me, check that every quotation appears in the submission.
 ```
 
-## Fill in
+## Have ready
 
-| Placeholder | Example |
-|---|---|
-| `{{cohort}}` | second-year MBA |
-| rubric | your assignment rubric (see [rubric builder](../assessment/rubric-builder.md)) |
+The rubric and an anonymised submission.
 
 ## Check the output
 

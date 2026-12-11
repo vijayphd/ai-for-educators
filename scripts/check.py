@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-PROMPT_SECTIONS = ["## Prompt", "## Fill in", "## Check the output"]
+PROMPT_SECTIONS = ["## Prompt", "## Have ready", "## Check the output"]
 NAME_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 problems = []
 
@@ -22,6 +22,8 @@ for p in sorted((ROOT / "prompts").rglob("*.md")):
             problems.append(f"{rel}: missing section '{s}'")
     if "```text" not in text:
         problems.append(f"{rel}: prompt must be in a ```text block")
+    if "{{" in text:
+        problems.append(f"{rel}: has a {{{{placeholder}}}}; the prompt should ask for it instead")
 
 for skill in sorted(p for p in (ROOT / "skills").iterdir() if p.is_dir()):
     md = skill / "SKILL.md"
