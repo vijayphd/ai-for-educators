@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "AI for Educators"
+abstract: "Prompt library, installable agent skills and guides for teachers and researchers: course design, assessment, feedback, research writing and OBE documentation."
+authors:
+  - name: "Vijayakumar P"
+    website: "https://vijayphd.com"
+license: CC-BY-4.0
+repository-code: "https://github.com/vijayphd/ai-for-educators"
+url: "https://github.com/vijayphd/ai-for-educators"
