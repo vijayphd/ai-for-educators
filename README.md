@@ -146,4 +146,4 @@ Prompts, skills and guides are licensed under [CC BY 4.0](LICENSE): use and adap
 
 ---
 
-<sub>Made by [Dr. Vijayakumar P](https://vijayphd.com) · Ph.D. (Management), MBA, UGC JRF · free open textbooks at [yuvijen.com](https://yuvijen.com) · [YouTube](https://www.youtube.com/@Yuvijen) · [LinkedIn](https://www.linkedin.com/in/vijaymbaphd)</sub>
+<sub>Made by [Dr. Vijayakumar P](https://vijayphd.com) · Ph.D. (Management), MBA, UGC JRF · free open textbooks at [yuvijen.com](https://yuvijen.com) · [YouTube](https://www.youtube.com/@profvijayphd) · [LinkedIn](https://www.linkedin.com/in/vijaymbaphd)</sub>
